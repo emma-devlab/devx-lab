@@ -1,0 +1,5 @@
+# requirements-dev.txt
+# Dev & Test Dependencies
+pytest
+black
+flake8
